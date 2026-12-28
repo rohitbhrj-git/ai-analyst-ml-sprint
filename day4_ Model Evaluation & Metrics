@@ -1,0 +1,30 @@
+from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score, confusion_matrix
+from sklearn.metrics import mean_squared_error, mean_absolute_error
+import numpy as np
+
+"""x_true = [0, 1, 1, 0, 1, 0, 1, 1]
+x_pred = [0, 1, 0, 0, 1, 1, 1, 0]
+
+#evaluate the model
+
+print("Accuracy:", accuracy_score(x_true, x_pred))
+print("Precision:", precision_score(x_true, x_pred))
+print("Recall:", recall_score(x_true, x_pred))
+print("F1 Score:", f1_score(x_true, x_pred))
+print("Confusion Matrix:")
+print(confusion_matrix(x_true, x_pred))"""
+
+
+#real values
+real_scores = [90, 60, 80, 100]
+
+#model predicted values
+predicted_scores = [85, 70, 70, 95]
+
+mae = mean_absolute_error(real_scores, predicted_scores)
+mse = mean_squared_error(real_scores, predicted_scores)
+rmse = np.sqrt(mse)
+
+print("Mean Absolute Error:", mae)
+print("Mean Squared Error:", mse)
+print("Root Mean Squared Error:", rmse)
